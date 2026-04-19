@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="hc">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ubuntu Legacy Group | Business Elite</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Marcellus&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #050505; color: #ffffff; }
+        h1, h2, .legacy-font { font-family: 'Marcellus', serif; }
+        .gold-text { background: linear-gradient(to right, #d4af37, #f2d472); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .gold-bg { background: linear-gradient(135deg, #d4af37 0%, #b8860b 100%); }
+        .glass-card { background: rgba(255, 255, 255, 0.02); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.05); }
+        .hidden-section { display: none; }
+        .active-section { display: block; animation: fadeIn 0.6s ease; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.9); z-index: 100; align-items: center; justify-content: center; padding: 20px; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="fixed top-0 w-full z-50 bg-black/90 border-b border-white/5 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3 cursor-pointer" onclick="showSection('home')">
+                <div class="h-10 w-10 gold-bg rounded flex items-center justify-center font-bold text-black text-xl">U</div>
+                <span class="font-bold tracking-widest uppercase text-sm">Ubuntu Legacy</span>
+            </div>
+            <div class="hidden md:flex gap-8 text-[10px] font-bold uppercase tracking-widest">
+                <button onclick="showSection('home')" class="hover:text-amber-500 transition">Akèy</button>
+                <button onclick="showSection('boutik')" class="hover:text-amber-500 transition">Boutik</button>
+                <button onclick="showSection('ide')" class="hover:text-amber-500 transition">Ide</button>
+            </div>
+            <a href="https://wa.me/50939940477" target="_blank" class="text-amber-500 text-lg hover:scale-110 transition"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+    </nav>
+
+    <main id="home" class="active-section pt-40 px-6 pb-20">
+        <div class="max-w-4xl mx-auto text-center">
+            <span class="text-amber-500 font-bold uppercase tracking-[0.3em] text-[10px] mb-4 block underline">Legacy Business Excellence</span>
+            <h1 class="text-4xl md:text-5xl font-light mb-8 leading-tight">Bati yon <span class="gold-text italic">eritaj</span> san limit.</h1>
+            <p class="text-slate-400 text-sm md:text-base mb-12 max-w-xl mx-auto leading-relaxed font-light">Eksplore koleksyon pwodwi pwofesyonèl nou yo epi dekouvri vizyon k ap chanje fason nou fè biznis nan kominote a.</p>
+            
+            <div class="grid md:grid-cols-2 gap-6 mt-16">
+                <div class="glass-card p-10 rounded-2xl text-left cursor-pointer group" onclick="showSection('boutik')">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=400&q=80" class="h-32 w-full object-cover rounded-xl mb-6 opacity-60 group-hover:opacity-100 transition" alt="Boutik">
+                    <h3 class="text-lg font-bold mb-2 uppercase tracking-widest">Boutik Enligne</h3>
+                    <p class="text-slate-500 text-xs">Pwodwi kalite siperyè chwazi pou ou.</p>
+                </div>
+                <div class="glass-card p-10 rounded-2xl text-left cursor-pointer group" onclick="showSection('ide')">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=400&q=80" class="h-32 w-full object-cover rounded-xl mb-6 opacity-60 group-hover:opacity-100 transition" alt="Ide">
+                    <h3 class="text-lg font-bold mb-2 uppercase tracking-widest">Ide Biznisman</h3>
+                    <p class="text-slate-500 text-xs">Konsèy ak estrateji pou antreprenè.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section id="boutik" class="hidden-section pt-32 px-6 pb-20">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-light mb-12 text-center uppercase tracking-[0.2em]">Koleksyon <span class="gold-text">Premium</span></h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="glass-card rounded-2xl overflow-hidden p-4">
+                    <img src="https://images.unsplash.com/photo-1626808642875-0aa545482df0?auto=format&fit=crop&w=500&q=80" class="h-64 w-full object-cover rounded-xl" alt="Lwil Maskreti">
+                    <div class="py-6">
+                        <h3 class="font-bold text-lg mb-1">Lwil Maskreti Bio</h3>
+                        <p class="text-slate-500 text-xs mb-4">Swen natirèl, pirifikasyon ak kwasans.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-500 font-bold">$15.00</span>
+                            <a href="https://wa.me/50939940477?text=Mwen%20ta%20renmen%20achte%20Lwil%20Maskreti%20a" class="gold-bg text-black px-4 py-2 rounded-lg text-[10px] font-bold uppercase tracking-widest">Achte</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-2xl overflow-hidden p-4">
+                    <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=500&q=80" class="h-64 w-full object-cover rounded-xl" alt="Siwo Myèl">
+                    <div class="py-6">
+                        <h3 class="font-bold text-lg mb-1">melon Natirèl</h3>
+                        <p class="text-slate-500 text-xs mb-4">100% natirèl, rekòlte ak swen.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-500 font-bold">$20.00</span>
+                            <a href="https://wa.me/50939940477?text=Mwen%20ta%20renmen%20achte%20Siwo%20Myèl%20la" class="gold-bg text-black px-4 py-2 rounded-lg text-[10px] font-bold uppercase tracking-widest">Achte</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-2xl overflow-hidden p-4">
+                    <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=500&q=80" class="h-64 w-full object-cover rounded-xl" alt="Kafe">
+                    <div class="py-6">
+                        <h3 class="font-bold text-lg mb-1">Kafe Eritaj</h3>
+                        <p class="text-slate-500 text-xs mb-4">Bon sant ak gou mòn lakay.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-500 font-bold">$12.00</span>
+                            <a href="https://wa.me/50939940477?text=Mwen%20ta%20renmen%20achte%20Kafe%20Eritaj%20la" class="gold-bg text-black px-4 py-2 rounded-lg text-[10px] font-bold uppercase tracking-widest">Achte</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ide" class="hidden-section pt-32 px-6 pb-20">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-light mb-16 text-center gold-text uppercase tracking-widest">Journal Antreprenè</h2>
+            
+            <div class="space-y-6">
+                <div class="glass-card p-8 rounded-2xl flex justify-between items-center">
+                    <div>
+                        <span class="text-amber-500 text-[10px] font-bold uppercase block mb-1">Finans</span>
+                        <h3 class="text-xl font-bold">Kijan pou w jere premye pwofi w?</h3>
+                    </div>
+                    <button onclick="openModal('Kijan pou w jere premye pwofi w?', 'Sekrè siksè nenpòt biznis se pa nan kantite lajan ou fè, men nan kijan ou re-envesti l. Premye pwofi ou a pa dwe depanse nan plezi, li dwe tounen gaz pou fè motè biznis la kouri pi fò. Mete 50% nan stock, 30% nan ekonomi, epi itilize 20% pou operasyon.')" class="text-amber-500 text-xs font-bold border border-amber-500/30 px-4 py-2 rounded-full">LI ATIK LA</button>
+                </div>
+                <div class="glass-card p-8 rounded-2xl flex justify-between items-center">
+                    <div>
+                        <span class="text-amber-500 text-[10px] font-bold uppercase block mb-1">Estrateji</span>
+                        <h3 class="text-xl font-bold">Pouvwa rezo "Ubuntu" a</h3>
+                    </div>
+                    <button onclick="openModal('Pouvwa rezo Ubuntu a', 'Mwen ekziste paske nou ekziste. Nan biznis, kolaborasyon toujou depase konpetisyon. Lè nou sipòte lòt antreprenè nan kominote a, nou kreye yon ekosistèm solid kote tout moun ka genyen. Pa bati yon miray, bati yon pon.')" class="text-amber-500 text-xs font-bold border border-amber-500/30 px-4 py-2 rounded-full">LI ATIK LA</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="articleModal" class="modal" onclick="closeModal()">
+        <div class="bg-[#111] p-10 rounded-3xl max-w-lg w-full border border-white/10" onclick="event.stopPropagation()">
+            <h3 id="modalTitle" class="text-2xl font-bold gold-text mb-4"></h3>
+            <p id="modalBody" class="text-slate-400 text-sm leading-relaxed mb-8"></p>
+            <button onclick="closeModal()" class="w-full py-3 bg-white/5 rounded-xl font-bold text-xs uppercase tracking-widest">Fèmen</button>
+        </div>
+    </div>
+
+    <footer class="py-20 border-t border-white/5 text-center">
+        <p class="text-slate-600 text-[10px] font-bold tracking-widest uppercase mb-6">&copy; 2026 Ubuntu Legacy Group</p>
+        <div class="flex justify-center gap-8 text-xl">
+            <a href="https://wa.me/50939940477" target="_blank" class="hover:text-amber-500 transition"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#" class="hover:text-amber-500 transition"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        function showSection(id) {
+            ['home', 'boutik', 'ide'].forEach(s => document.getElementById(s).classList.add('hidden-section'));
+            document.getElementById(id).classList.remove('hidden-section');
+            document.getElementById(id).classList.add('active-section');
+            window.scrollTo(0,0);
+        }
+
+        function openModal(title, body) {
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalBody').innerText = body;
+            document.getElementById('articleModal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('articleModal').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
